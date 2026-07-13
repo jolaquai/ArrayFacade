@@ -1,7 +1,6 @@
 name: Tests
 
-# Test-only workflow. This repository has NO automated release pipeline, by design:
-# nothing in here (or anywhere else in CI) tags, packs, publishes, or creates releases.
+# Test-only workflow. Packing, tagging, and publishing releases is release.yml's job.
 
 on:
   push:
